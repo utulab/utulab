@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f9fc;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 2rem;
+  background: white;
+  margin-top: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+}
+
+.question {
+  margin-bottom: 2rem;
+}
+
+.question h2 {
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  background: #f0f4f8;
+  border-radius: 10px;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+label:hover {
+  background: #dceaf7;
+}
+
+button {
+  background-color: #0a6ebd;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #094a8a;
+}
+
+.hidden {
+  display: none;
+}
+
+#result {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #e8f6e0;
+  border: 1px solid #b2d8a9;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 1.1rem;
+}

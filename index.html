@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Test Vocacional - Conecta UTU</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Test Vocacional UTU</h1>
+    <form id="vocationalTest">
+      <div class="question">
+        <h2>1. ¿Qué actividad prefieres?</h2>
+        <label><input type="radio" name="q1" value="realista"> Armar o reparar cosas</label>
+        <label><input type="radio" name="q1" value="investigativo"> Hacer experimentos</label>
+        <label><input type="radio" name="q1" value="artístico"> Dibujar o diseñar</label>
+        <label><input type="radio" name="q1" value="social"> Ayudar a otros</label>
+      </div>
+
+      <div class="question">
+        <h2>2. ¿Cómo te gustaría aprender?</h2>
+        <label><input type="radio" name="q2" value="convencional"> Manuales y teoría</label>
+        <label><input type="radio" name="q2" value="realista"> Practicando con las manos</label>
+        <label><input type="radio" name="q2" value="emprendedor"> Liderando proyectos</label>
+        <label><input type="radio" name="q2" value="social"> En equipo o con personas</label>
+      </div>
+
+      <div class="question">
+        <h2>3. ¿Qué tipo de tareas disfrutas?</h2>
+        <label><input type="radio" name="q3" value="investigativo"> Resolver problemas o analizar datos</label>
+        <label><input type="radio" name="q3" value="artístico"> Crear contenido o arte</label>
+        <label><input type="radio" name="q3" value="emprendedor"> Tomar decisiones o vender ideas</label>
+        <label><input type="radio" name="q3" value="convencional"> Organizar y seguir instrucciones</label>
+      </div>
+
+      <button type="submit">Enviar respuestas</button>
+    </form>
+
+    <div id="result" class="hidden"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
